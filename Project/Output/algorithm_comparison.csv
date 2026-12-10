@@ -1,0 +1,5 @@
+Algorithm,Best K/C,Silhouette Score,SSD,Noise Points,Notes
+K-Means,3,0.572,6.4479,0,Elbow method; K=3
+DBSCAN,3,0.5272,N/A,2,"eps=0.5, min_pts=4, core_sil=0.6359"
+Hierarchical,3,0.5309,N/A,0,Best linkage: centroid
+Fuzzy C-Means,3,0.5647,N/A,0,FPC=0.8179

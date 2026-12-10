@@ -1,6 +1,3 @@
-<div style= "width: 100%; background-image: linear-gradient(90deg,rgb(20, 0, 36),rgb(31, 0, 56),rgb(66, 13, 94)); background-size: contain;">
-<div style= "backdrop-filter: blur(15px) brightness(150%); padding: 25px" >
-
 # 🐦‍🔥🔥 **C++ NOTES** 🔥🐦‍🔥
 
 <br>
@@ -13,18 +10,18 @@
 
 <br>
 
-## 🔥 Keywords in C++
+## 🔥 Keywords in C++ [40]
 
 |          |        | Keywords |          |           |
 | :------- | :----: | :------: | :------: | --------: |
-| auto     | double |   int    |  struct  |       asm |
+| auto     | double |   int   |  struct  |       asm |
 | break    |  else  |   long   |  switch  |      \_cs |
 | case     |  enum  | register |  typeof  |      \_ds |
-| char     | extern |  return  |  union   |       far |
-| const    | floar  |  short   | unsigned |      huge |
-| continue |  for   |  signed  |   void   |      near |
+| char     | extern |  return  |  union  |       far |
+| const    | floar |  short  | unsigned |      huge |
+| continue |  for  |  signed  |   void   |      near |
 | default  |  goto  |  sizeof  | volatile | interrupt |
-| do       |   if   |  static  |  while   |    pascal |
+| do       |   if   |  static  |  while  |    pascal |
 
 <br>
 
@@ -110,8 +107,8 @@ int main(){
 | Function   |      Class      |       short |
 | Array      |    Structure    |        long |
 | Pointer    |      Union      |    unsigned |
-| Reference  |      Enum       |      signed |
-|            |    Type Def     |       const |
+| Reference  |      Enum      |      signed |
+|            |    Type Def    |       const |
 
 <br>
 
@@ -236,28 +233,28 @@ Variables are containers which may hold constants and expressions, they start wi
 
 | 🔥 Arithematic Operators | 🔥 Relational Operators |
 | :----------------------: | :---------------------: |
-|         a `+` b          |        a `==` b         |
-|         a `-` b          |        a `!=` b         |
-|         a `*` b          |         a `<` b         |
-|         a `/` b          |         a `>` b         |
-|         a `%` b          |        a `<=` b         |
-|                          |        a `>=` b         |
+|        a `+` b        |       a `==` b       |
+|        a `-` b        |       a `!=` b       |
+|        a `*` b        |        a `<` b        |
+|        a `/` b        |        a `>` b        |
+|        a `%` b        |       a `<=` b       |
+|                          |       a `>=` b       |
 
 | 🔥 Logical Operators | 🔥 Unary Operators |
 | :------------------: | :----------------: |
-|       a `&&` b       |       `i++`        |
-|      a `\|\|` b      |       `++i`        |
-|         `!`a         |       `i--`        |
-|                      |       `--i`        |
+|      a `&&` b      |      `i++`      |
+|      a `\|\|` b      |      `++i`      |
+|        `!`a        |      `i--`      |
+|                      |      `--i`      |
 
 | 🔥 Bitwise Operators | 🔥 Assignment Operators |
 | :------------------: | :---------------------: |
-|       a `&` b        |         a `=` b         |
-|       a `\|` b       |        a `+=` b         |
-|       a `<<`3        |        a `-=` b         |
-|       a `>>`2        |        a `*=` b         |
-|       a `^` b        |        a `/=` b         |
-|        `~` b         |        a `%=` b         |
+|      a `&` b      |        a `=` b        |
+|      a `\|` b      |       a `+=` b       |
+|      a `<<`3      |       a `-=` b       |
+|      a `>>`2      |       a `*=` b       |
+|      a `^` b      |       a `/=` b       |
+|       `~` b       |       a `%=` b       |
 
 > 📝 NOTE : Multiple assignment are possible like
 > `int a = b = c = 10`
@@ -472,6 +469,7 @@ std::array<int, 5> arr = {1, 2, 3, 4, 5};
 - `arr.back()` last element.
 - `arr.data()` pointer to underlying raw array, safe even array is empty.
   > 📝 NOTE : `&arr[0]` also give the same thing but undefined behaviour of pointer when empty array.
+  >
 
 ♦️ Capacity
 
@@ -606,14 +604,11 @@ vector<int>::iterator itr;
 ♦️ Miscellaneous
 
 - `vector.data()` pointer to underlying raw array, safe even array is empty.
-
 - `vector.clear()` It clears all the elements and size become 0.
 - `vector.resize(n, 0)` It changes the size of the vector.
-
 - `vector.erase(Iter)` It clears the element or a range pointed by iter
   ▫️ `vector.erase(IterSt, IterEnd)`
 - `vector.empty()` It tells if vector is empty or not.
-
 - `swap(vect1, vect2)` It swaps two vectors not to values in a vecotor
 
 > 📝 NOTE : At runtime when, `push_back()` is used and no further space is left, then new mamory is allocated with double the size of current array.
@@ -1091,17 +1086,17 @@ C++ has three access modifiers:
 - public
 - private
 - protected
-  <br>
 
 | Modifier  | Class | Subclass | Outside |
 | :-------- | :---: | :------: | :-----: |
-| public    |  ✅   |    ✅    |   ✅    |
-| protected |  ✅   |    ✅    |   ❌    |
-| private   |  ✅   |    ❌    |   ❌    |
+| public    |  ✅  |    ✅    |   ✅   |
+| protected |  ✅  |    ✅    |   ❌   |
+| private   |  ✅  |    ❌    |   ❌   |
 
-  <br>
-  
-> 📝 NOTE 
+<br>
+
+> 📝 NOTE
+>
 > - Members are private by default
 > - Access through external file is not possible like in java
 > - For private members we define the public getter and setter functions to access them
@@ -1117,7 +1112,7 @@ Encapsulation is wrapping up of data (variables) and methods (member functions) 
 |      Encapsulation      |       Data Hiding       |
 | :---------------------: | :---------------------: |
 | Wrapping data + methods | Restricting data access |
-|      Broader Scope      |     Narrower Scope      |
+|      Broader Scope      |     Narrower Scope     |
 
 ♦️ Real Life Analogy
 Think of a capsule (medicine) 💊
@@ -1125,7 +1120,6 @@ Think of a capsule (medicine) 💊
 - Inside → chemicals (data)
 - Outside → coating (methods)
 - You cannot access chemicals directly
-  <br>
 
 ```cpp
 class BankAccount {
@@ -1158,6 +1152,7 @@ int main() {
 A **constructor** is a special member function that is automatically called when an object of a class is created.
 
 ### 🌟 Key Properties:
+
 - Same name as the class.
 - No return type (not even `void`).
 - Usually declared in the `public` section.
@@ -1166,6 +1161,7 @@ A **constructor** is a special member function that is automatically called when
 <br>
 
 ### 1️⃣ Default Constructor
+
 Constructor with no parameters. If no constructor is defined, the compiler provides a default one.
 
 ```cpp
@@ -1181,6 +1177,7 @@ public:
 <br>
 
 ### 2️⃣ Parameterized Constructor
+
 Constructor that accepts arguments to initialize member variables with specific values.
 
 ```cpp
@@ -1203,6 +1200,7 @@ int main() {
 <br>
 
 ### 3️⃣ Copy Constructor
+
 Used to initialize an object using another object of the same class.
 
 - **Syntax:** `ClassName(const ClassName &obj)`
@@ -1230,11 +1228,11 @@ int main() {
 
 ### 4️⃣ Shallow Copy vs Deep Copy
 
-| Feature | Shallow Copy | Deep Copy |
-| :--- | :--- | :--- |
+| Feature            | Shallow Copy                                      | Deep Copy                                    |
+| :----------------- | :------------------------------------------------ | :------------------------------------------- |
 | **Pointers** | Copies pointer values (both point to same memory) | Allocates new dynamic memory and copies data |
-| **Default** | Done by default copy constructor | Must be explicitly defined by programmer |
-| **Issue** | Double-free crash when destructor runs | Safe and independent objects |
+| **Default**  | Done by default copy constructor                  | Must be explicitly defined by programmer     |
+| **Issue**    | Double-free crash when destructor runs            | Safe and independent objects                 |
 
 ```cpp
 class Student {
@@ -1256,6 +1254,7 @@ public:
 <br>
 
 ### 5️⃣ Constructor Initializer List
+
 More efficient way to initialize data members before the constructor body executes.
 
 ```cpp
@@ -1273,6 +1272,7 @@ public:
 A **destructor** is a special member function that is automatically called when an object goes out of scope or is explicitly deleted with `delete`.
 
 ### 🌟 Key Properties:
+
 - Same name as the class preceded by a tilde (`~`).
 - No return type, takes no parameters (cannot be overloaded).
 - Only **one** destructor per class.
@@ -1298,6 +1298,7 @@ int main() {
 `this` is an implicit pointer available in all non-static member functions that holds the memory address of the current object.
 
 ### 🌟 Common Uses:
+
 1. Resolving name conflict between parameters and member variables.
 2. Returning reference to the current object for method chaining.
 
@@ -1336,25 +1337,29 @@ class DerivedClass : access_specifier BaseClass {
 
 ### 🛡️ Modes of Inheritance (Access Table)
 
-| Base Member | `public` Inheritance | `protected` Inheritance | `private` Inheritance |
-| :--- | :---: | :---: | :---: |
-| **`public`** | `public` | `protected` | `private` |
-| **`protected`** | `protected` | `protected` | `private` |
-| **`private`** | ❌ Not Inherited | ❌ Not Inherited | ❌ Not Inherited |
+| Base Member             | `public` Inheritance | `protected` Inheritance | `private` Inheritance |
+| :---------------------- | :--------------------: | :-----------------------: | :---------------------: |
+| **`public`**    |       `public`       |       `protected`       |       `private`       |
+| **`protected`** |     `protected`     |       `protected`       |       `private`       |
+| **`private`**   |    ❌ Not Inherited    |     ❌ Not Inherited     |    ❌ Not Inherited    |
 
 <br>
 
 ### 🌿 Types of Inheritance
 
 #### 1. Single Inheritance
+
 One base class $\rightarrow$ One derived class.
+
 ```cpp
 class Animal { public: void eat() { cout << "Eating"; } };
 class Dog : public Animal { public: void bark() { cout << "Barking"; } };
 ```
 
 #### 2. Multilevel Inheritance
+
 Class derived from another derived class (Grandparent $\rightarrow$ Parent $\rightarrow$ Child).
+
 ```cpp
 class A {};
 class B : public A {};
@@ -1362,7 +1367,9 @@ class C : public B {};
 ```
 
 #### 3. Multiple Inheritance
+
 One derived class inherits from more than one base class.
+
 ```cpp
 class Engine { public: void start() {} };
 class Body { public: void assemble() {} };
@@ -1374,7 +1381,9 @@ class Car : public Engine, public Body {};
 > `car.Engine::start();`
 
 #### 4. Hierarchical Inheritance
+
 Multiple derived classes inherit from a single base class.
+
 ```cpp
 class Shape {};
 class Circle : public Shape {};
@@ -1382,6 +1391,7 @@ class Rectangle : public Shape {};
 ```
 
 #### 5. Hybrid Inheritance & The Diamond Problem
+
 A combination of two or more inheritance types.
 
 ```
@@ -1425,6 +1435,7 @@ Overloading    Overloading       Functions
 Function call is resolved at compile time. Faster execution.
 
 #### A. Function Overloading
+
 Same function name with different parameter count or types.
 
 ```cpp
@@ -1437,6 +1448,7 @@ public:
 ```
 
 #### B. Operator Overloading
+
 Giving special meaning to an existing C++ operator when applied to user-defined data types.
 
 ```cpp
@@ -1464,9 +1476,11 @@ int main() {
 Function call is resolved at runtime using base class pointers / references and `virtual` functions.
 
 #### A. Function Overriding
+
 A derived class provides a specific implementation of a function already defined in its base class.
 
 #### B. Virtual Functions
+
 A member function in the base class declared with the `virtual` keyword, overridden in derived classes, resolved at runtime via **vtable** and **vptr**.
 
 ```cpp
@@ -1502,6 +1516,7 @@ int main() {
 Abstraction means displaying only the essential features of an object and hiding internal implementation details from the outside world.
 
 ### 🌟 How to achieve Abstraction in C++:
+
 1. **Using Classes & Access Modifiers:** (`private` / `protected` hide implementation; `public` provides interface).
 2. **Using Abstract Classes & Pure Virtual Functions.**
 
@@ -1537,12 +1552,12 @@ int main() {
 
 ### ⚖️ Encapsulation vs Abstraction
 
-| Feature | Encapsulation | Abstraction |
-| :--- | :--- | :--- |
-| **Focus** | **How** data is stored and bundled | **What** the object does (essential view) |
-| **Action** | Wrapping data + methods into one unit | Hiding background implementation |
-| **Mechanism** | `private`, `protected`, `public` | Abstract Classes, Pure Virtual Functions |
-| **Analogy** | A pill with capsule covering chemicals | Driving a car without knowing engine details |
+| Feature             | Encapsulation                            | Abstraction                                     |
+| :------------------ | :--------------------------------------- | :---------------------------------------------- |
+| **Focus**     | **How** data is stored and bundled | **What** the object does (essential view) |
+| **Action**    | Wrapping data + methods into one unit    | Hiding background implementation                |
+| **Mechanism** | `private`, `protected`, `public`   | Abstract Classes, Pure Virtual Functions        |
+| **Analogy**   | A pill with capsule covering chemicals   | Driving a car without knowing engine details    |
 
 <br>
 
@@ -1551,6 +1566,7 @@ int main() {
 A `friend` can access the `private` and `protected` members of a class even though it is not a member function/class.
 
 ### 1️⃣ Friend Function
+
 ```cpp
 class Box {
 private:
@@ -1565,6 +1581,7 @@ void printWidth(Box b) {
 ```
 
 ### 2️⃣ Friend Class
+
 All member functions of a friend class can access private and protected members.
 
 ```cpp
@@ -1589,10 +1606,12 @@ public:
 `static` members belong to the class itself, not to individual instances/objects.
 
 ### 1️⃣ Static Data Members
+
 - Only **one copy** exists, shared by all objects of the class.
 - Must be explicitly defined/initialized outside the class.
 
 ### 2️⃣ Static Member Functions
+
 - Can be called without creating an object using `ClassName::function()`.
 - Can **only access static data members** and other static functions (cannot use `this` pointer).
 
@@ -1620,7 +1639,3 @@ int main() {
 ```
 
 <br>
-
-</div>
-</div>
-

@@ -1,0 +1,5 @@
+Linkage_Method,Best_K,Best_Silhouette
+single,3,0.3156
+complete,3,0.5265
+centroid,3,0.5309
+average,3,0.5309

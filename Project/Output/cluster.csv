@@ -1,0 +1,25 @@
+Hour,Trip_Count,Cluster,Time_Period,Algorithm
+0,17953,2,Low Demand (Off-Peak),K-Means
+1,11527,2,Low Demand (Off-Peak),K-Means
+2,8562,2,Low Demand (Off-Peak),K-Means
+3,9199,2,Low Demand (Off-Peak),K-Means
+4,10040,2,Low Demand (Off-Peak),K-Means
+5,14932,2,Low Demand (Off-Peak),K-Means
+6,23456,0,Moderate Demand (Daytime),K-Means
+7,32545,0,Moderate Demand (Daytime),K-Means
+8,33387,0,Moderate Demand (Daytime),K-Means
+9,28486,0,Moderate Demand (Daytime),K-Means
+10,28558,0,Moderate Demand (Daytime),K-Means
+11,30120,0,Moderate Demand (Daytime),K-Means
+12,30900,0,Moderate Demand (Daytime),K-Means
+13,35832,0,Moderate Demand (Daytime),K-Means
+14,41357,1,High Demand (Peak),K-Means
+15,46053,1,High Demand (Peak),K-Means
+16,52403,1,High Demand (Peak),K-Means
+17,58260,1,High Demand (Peak),K-Means
+18,57268,1,High Demand (Peak),K-Means
+19,52332,1,High Demand (Peak),K-Means
+20,51859,1,High Demand (Peak),K-Means
+21,49528,1,High Demand (Peak),K-Means
+22,42218,1,High Demand (Peak),K-Means
+23,29346,1,High Demand (Peak),K-Means

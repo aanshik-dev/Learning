@@ -24,7 +24,10 @@ s3.upload_file("local.txt", "my-bucket", "remote.txt")
 s3.create_bucket(Bucket="my-bucket", CreateBucketConfiguration={"LocationConstraint": "ap-south-1"})
 
 # 4. Describe Running EC2 Instances
-ec2.describe_instances(Filters=[{"Name": "instance-state-name", "Values": ["running"]}])
+ec2.describe_instances(
+     		Filters=[{
+    			"Name": "instance-state-name", 
+    			"Values": ["running"]}])
 
 # 5. Get Public IP of EC2
 res = ec2.describe_instances(InstanceIds=["i-1234567890abcdef0"])
@@ -713,8 +716,6 @@ current_count = 0
 
 for line in sys.stdin:
     line = line.strip()
-    if not line:
-        continue
     word, count = line.split('\t')
     count = int(count)
 
@@ -725,7 +726,6 @@ for line in sys.stdin:
             print(f"{current_word}\t{current_count}")
         current_word = word
         current_count = count
-
 # Emit last key
 if current_word is not None:
     print(f"{current_word}\t{current_count}")
@@ -772,8 +772,7 @@ for line in sys.stdin:
     # Strip punctuation and convert to lowercase
     line = line.translate(str.maketrans('', '', string.punctuation)).lower()
     for word in line.split():
-        if word:
-            print(f"{word}\t1")
+      print(f"{word}\t1")
 ```
 
 #### `reducer_distinct.py`
@@ -785,8 +784,6 @@ current_word = None
 
 for line in sys.stdin:
     line = line.strip()
-    if not line:
-        continue
     word = line.split('\t')[0]
 
     # Because Hadoop sorts identical keys together, print each word only once
